@@ -63,7 +63,7 @@ elseif choice2 == 2 then
             print("Please enter a valid number.")
 
         elseif guess == secret then
-            print("🎉 Congratulations! You guessed the number!")
+            print(" Congratulations! You guessed the number!")
             break
 
         elseif guess < secret then
